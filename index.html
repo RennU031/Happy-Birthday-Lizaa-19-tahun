@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd6e7">
+  <title>A Little Birthday Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ambient" aria-hidden="true"></div>
+  <main id="app">
+    <section class="screen active" id="passwordScreen">
+      <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+      <div class="sparkle s1">✦</div><div class="sparkle s2">♡</div><div class="sparkle s3">✧</div>
+      <div class="login-card">
+        <div class="bow">🎀</div>
+        <div class="mascot bunny" id="loginBunny" aria-label="Kelinci lucu">🐰<span class="mascot-heart">♡</span></div>
+        <p class="eyebrow">A TINY LITTLE SECRET</p>
+        <h1>Someone has prepared<br>a little surprise for you <em>♡</em></h1>
+        <p class="subtext">Masukkan tanggal lahir Bububb!</p>
+        <form id="passwordForm">
+          <input id="passwordInput" type="password" inputmode="numeric" maxlength="8" placeholder="secret code..." autocomplete="off" aria-label="Kode rahasia">
+          <button class="primary-btn" type="submit">Unlock my surprise ♡</button>
+        </form>
+        <p id="passwordMessage" class="feedback" aria-live="polite"></p>
+        <div class="tiny-note">made with a little bit of magic ✧</div>
+      </div>
+      <div class="floating-deco deco-left">🌷</div><div class="floating-deco deco-right">🦋</div>
+    </section>
+
+    <section class="screen" id="giftScreen">
+      <div class="page-kicker">A PRESENT JUST FOR YOU</div>
+      <h1 class="section-title">YAYYY! YOU MADE IT! <em>♡</em></h1>
+      <p class="section-subtitle">There's a little surprise just for you!</p>
+      <p class="gift-instruction">Come on, open your present!</p>
+      <button class="gift-stage" id="giftButton" aria-label="Buka kado">
+        <span class="gift-orbit orbit-one">✦</span><span class="gift-orbit orbit-two">♡</span>
+        <span class="gift-box">
+          <span class="gift-lid"></span><span class="gift-body"></span>
+          <span class="gift-ribbon-vertical"></span><span class="gift-ribbon-horizontal"></span>
+          <span class="gift-bow bow-left"></span><span class="gift-bow bow-right"></span>
+          <span class="gift-knot"></span>
+        </span>
+        <span class="gift-glow"></span>
+      </button>
+      <div class="gift-bunny">🐰<small>tap tap!</small></div>
+      <button class="tap-hint" id="tapGift">TAP THE GIFT! ✨</button>
+      <p class="microcopy">Psst... something lovely is waiting inside.</p>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen">
+      <div class="letter-wrap">
+        <div class="letter-paper" id="letterPaper">
+          <div class="paper-tape">🎀</div>
+          <div class="paper-sticker sticker-one">🌷</div><div class="paper-sticker sticker-two">🐻</div>
+          <div class="letter-content">
+            <p class="letter-to type-line">TO THE PRETTIEST GIRL ♡</p>
+            <h1 class="letter-heading type-line">HAPPY BIRTHDAYYYYY!!</h1>
+            <div class="letter-copy" id="letterCopy">
+              <p class="type-line">Selamat ulang tahun yang ke-19 buat Lizaaa, cewek yang paling aku cintahhh dan palinggg aku sayangggg. Cieee, sekarang udah nambah umur lagiii yaa sayanggg.</p>
+              <p class="type-line">Semoga di umur yang baru ini makin banyak hal baik yang dateng ke hidup kamuuu. Apa pun yang selama ini kamu pengenin dan cita-citain, semoga satu per satu bisa tercapai yaaa. Aku pengen lihat kamu bisa dapetin semua hal yang bikin kamu bahagia.</p>
+              <p class="type-line">Semoga kamu selalu diberikan kesehatan, panjang umur, dan bisa terus jadi orang yang bermanfaat serta berbakti kepada banyak orang. Semoga kamu juga selalu dikelilingi orang-orang baik dan tulus, terutama nanti di lingkungan kerja kamu. Semoga kamu ketemu orang-orang yang bisa menghargai, mendukung, dan membawa pengaruh baik buat kamu. Aku bakal selalu doain yang terbaik buat kamuuu.</p>
+              <p class="type-line">Dan semoga seiring bertambahnya umur, kamu juga makin dewasa dalam berpikir, makin bisa melihat jauh ke depan, dan lebih bijak dalam mengambil setiap keputusan. Jangan terburu-buru dalam menentukan sesuatu, pikirin baik-baik mana yang memang terbaik buat diri kamu dan masa depan kamu. Aku berharap semua langkah yang kamu ambil nantinya bisa membawa kamu ke hal-hal yang baik.</p>
+              <p class="type-line">Stay pretty, stay happy, and keep shining like a little star!</p>
+              <p class="type-line strong-line">Once again, HAPPY BIRTHDAY, PRETTY GIRL!!</p>
+              <p class="type-line signature">Sending you lots of love and virtual hugs! ♡</p>
+            </div>
+            <div class="letter-actions" id="letterActions">
+              <button class="soft-btn" id="hugButton">Send a virtual hug ♡</button>
+              <button class="soft-btn" id="sparkleButton">Make it sparkle! ✧</button>
+              <button class="primary-btn" id="nextSurprise">Open my next surprise ♡</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hug-pop" id="hugPop" aria-hidden="true"><span>🐻</span><b>♡</b><small>big squishy hug!</small></div>
+    </section>
+
+    <section class="screen" id="surpriseScreen">
+      <p class="page-kicker">LITTLE THINGS, BIG LOVE</p>
+      <h1 class="section-title">A little box of happiness <em>♡</em></h1>
+      <p class="section-subtitle">Pick a little magic. There's no wrong choice!</p>
+      <div class="surprise-grid">
+        <article class="surprise-card">
+          <div class="card-illustration flower-illustration">🌸<span>✦</span></div>
+          <h2>Magic Button</h2><p>Press it and let the magic bloom.</p>
+          <button class="soft-btn" id="magicButton">CLICK FOR MAGIC!</button>
+          <p class="card-result" id="magicResult"></p>
+        </article>
+        <article class="surprise-card game-card">
+          <div class="card-illustration">💗<span>✧</span></div>
+          <h2>Catch the Hearts</h2><p>Tap the falling cuties to collect 10 points!</p>
+          <div class="score-line">HEARTS: <b id="score">0</b> / 10</div>
+          <div class="catch-area" id="catchArea"><span class="catch-start">Ready, set, catch! ♡</span></div>
+          <button class="soft-btn" id="startGame">Start catching ♡</button>
+          <p class="card-result" id="gameResult"></p>
+        </article>
+        <article class="surprise-card wish-card">
+          <div class="card-illustration cake" id="cake">🎂<span class="candle-flame" id="flame">✦</span></div>
+          <h2>Make a Wish</h2><p>Close your eyes and make a wish...</p>
+          <button class="soft-btn" id="blowButton">Tap the candle ✧</button>
+          <p class="card-result" id="wishResult"></p>
+        </article>
+      </div>
+      <button class="primary-btn continue-btn" id="toFinal" disabled>One last little thing ♡</button>
+    </section>
+
+    <section class="screen final-screen" id="finalScreen">
+      <div class="final-stars" aria-hidden="true">✦　♡　✧　✦　♡　✧</div>
+      <div class="final-bear">🧸<span>💐</span></div>
+      <p class="page-kicker">TODAY IS YOURS</p>
+      <h1 class="final-title">HAPPY BIRTHDAY,<br>BEAUTIFUL! <em>♡</em></h1>
+      <h2>Today is all about you!</h2>
+      <p class="final-message">Semoga hari ini menjadi awal dari banyak kebahagiaan baru. Aku harap kamu bisa jadi lebih baik ya sayangku seperti doaku dan doamu.</p>
+      <p class="script-line">Have the sweetest birthday ever!</p>
+      <p class="love-line">LOTS OF LOVE FOR YOU ♡</p>
+      <button class="primary-btn replay-btn" id="replayButton">REPLAY OUR LITTLE SURPRISE ↻</button>
+      <div class="final-foot">a little digital gift, just for you ✧</div>
+    </section>
+  </main>
+  <div id="effects" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
